@@ -20,7 +20,8 @@ The application uses Next.js with `output: "export"` (`next.config.mjs`) to gene
 ## Deployment Workflow
 
 - Pushing to `main` on `ericshark/Personal-Site` triggers a Vercel production deployment.
-- `vercel.json` sets `Content-Type: image/png` on the extensionless `/opengraph-image` route and permanently redirects `www.ericzwierzynski.dev` to `https://ericzwierzynski.dev`.
+- `vercel.json` sets `Content-Type: image/png` on the extensionless `/opengraph-image` route.
+- The `www.ericzwierzynski.dev` domain is set in Vercel (Project → Settings → Domains) to redirect to `ericzwierzynski.dev` with a 308. This runs before Vercel's cache. The host-based redirect in `vercel.json` alone missed the cached homepage (`/`). Verified 2026-12-01.
 - Custom domains `ericzwierzynski.dev` and `www.ericzwierzynski.dev` use DNS-only Cloudflare CNAME records pointing to Vercel.
 
 ## Configuration
