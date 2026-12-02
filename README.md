@@ -13,7 +13,7 @@ npm ci
 npm run dev -- --port 3001
 ```
 
-Open <http://localhost:3001>. If occupied, use `--port 3002` and keep
+Open <http://localhost:3001>. Career's app also uses 3001; if occupied, use `--port 3002` and keep
 incrementing until a port is available.
 
 ## Useful commands
